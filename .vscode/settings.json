@@ -16,5 +16,11 @@
   },
   "yaml.schemas": {
     "./.schemas/collection.schema.json": "*.collection.yml"
-  }
+  },
+  "github.copilot.customAgents": [
+    {
+      "name": "terraform",
+      "path": "./agents/terraform.agent.md"
+    }
+  ]
 }
